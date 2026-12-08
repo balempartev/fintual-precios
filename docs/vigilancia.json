@@ -12,9 +12,9 @@
   "legacy_native_opening_acceptance": "PENDING",
   "opening_authority": "public.radar_external_daily_capture_audit",
   "opening_evidence_verified_here": false,
-  "checked_at_utc": "2026-12-07T02:27:07.515147+00:00",
-  "date_ny": "2026-12-06",
-  "watchdog_run_id": "47735679015",
+  "checked_at_utc": "2026-12-08T02:54:41.820418+00:00",
+  "date_ny": "2026-12-07",
+  "watchdog_run_id": "47974593304",
   "recovery": null,
   "notification_receipt": "UNVERIFIED",
   "failure_email_once_per_day": false
