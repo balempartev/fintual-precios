@@ -1,7 +1,5 @@
 {
-  "date": "2026-12-18",
-  "attempts": 1,
-  "last_attempt": "2026-12-18T18:02:42.902716+00:00",
-  "incident_number": 23,
-  "failure_signaled": true
+  "date": "2026-12-20",
+  "attempts": 0,
+  "last_attempt": null
 }

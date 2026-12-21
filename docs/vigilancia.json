@@ -1,7 +1,7 @@
 {
   "health": "CLOSED",
-  "age_sec": 24736.107205,
-  "latest_run_id": "50356041566",
+  "age_sec": null,
+  "latest_run_id": null,
   "opening_acceptance": "EXTERNAL_AUDIT_REQUIRED",
   "genuine_schedule_runs": [],
   "start_gaps_sec": [],
@@ -12,9 +12,9 @@
   "legacy_native_opening_acceptance": "PENDING",
   "opening_authority": "public.radar_external_daily_capture_audit",
   "opening_evidence_verified_here": false,
-  "checked_at_utc": "2026-12-19T00:58:02.107205+00:00",
-  "date_ny": "2026-12-18",
-  "watchdog_run_id": "50421878064",
+  "checked_at_utc": "2026-12-21T00:21:06.127282+00:00",
+  "date_ny": "2026-12-20",
+  "watchdog_run_id": "50700241392",
   "recovery": null,
   "notification_receipt": "UNVERIFIED",
   "failure_email_once_per_day": false
