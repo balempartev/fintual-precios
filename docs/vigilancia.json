@@ -1,5 +1,5 @@
 {
-  "health": "CLOSED",
+  "health": "STALE_OR_MISSING",
   "age_sec": null,
   "latest_run_id": null,
   "opening_acceptance": "EXTERNAL_AUDIT_REQUIRED",
@@ -9,13 +9,18 @@
   "task_publication_monitor": "BLOCKED_NO_EXTERNAL_TASKS_RECEIPT_API",
   "work_credits_required": false,
   "same_provider_limitation": "This watchdog is independent of the collector job, but shares GitHub availability.",
-  "legacy_native_opening_acceptance": "PENDING",
+  "legacy_native_opening_acceptance": "FAILED",
   "opening_authority": "public.radar_external_daily_capture_audit",
   "opening_evidence_verified_here": false,
-  "checked_at_utc": "2026-12-22T02:52:35.981809+00:00",
-  "date_ny": "2026-12-21",
-  "watchdog_run_id": "50957928133",
-  "recovery": null,
+  "checked_at_utc": "2026-12-22T19:52:37.432370+00:00",
+  "date_ny": "2026-12-22",
+  "watchdog_run_id": "51154290368",
+  "recovery": "DISPATCH_REQUESTED_NOT_COMPLETED",
   "notification_receipt": "UNVERIFIED",
-  "failure_email_once_per_day": false
+  "incident": {
+    "number": 24,
+    "url": "https://github.com/balempartev/fintual-precios/issues/24",
+    "existing": false
+  },
+  "failure_email_once_per_day": true
 }
